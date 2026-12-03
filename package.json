@@ -1,0 +1,22 @@
+{
+  "name": "mcp-code-execution-runtime",
+  "version": "1.0.0",
+  "description": "Programmatic tool calling and lazy result loading engine for agentic workflows via MCP",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node --test dist/**/*.test.js",
+    "dev": "tsx src/index.ts",
+    "demo:gemini": "tsx src/demo-gemini.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  }
+}
